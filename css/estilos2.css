@@ -1,0 +1,74 @@
+/* estilos compartidos para el sitio (productos.html) */
+html, body {
+  height: 100%;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 72px; /* espacio para navbar fija */
+  margin: 0;
+}
+main {
+  flex: 1 0 auto;
+}
+
+
+.products-wrap{
+  max-width:1200px;
+  margin:24px auto;
+  padding:0 16px 48px;
+}
+
+.card-img-top{
+  height:160px;
+  object-fit:cover;
+}
+
+.product-card{
+  border:0;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(2,6,23,0.06);
+  overflow:hidden;
+}
+
+/*nosotros*/
+
+    body { padding-top:72px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:#f7f9fb; margin:0; }
+    .card-main{ max-width:900px; margin:24px auto; border-radius:12px; padding:26px; box-shadow:0 8px 30px rgba(2,6,23,0.06); background:#fff; }
+    h1{ font-size:1.5rem; margin-bottom:6px; }
+    .lead{ color:#6b7280; margin-bottom:18px; }
+    .section-title{ font-weight:600; margin-top:18px; }
+    .values { display:flex; gap:16px; flex-wrap:wrap; margin-top:12px; }
+    .value { flex:1 1 200px; background:#fbfdff; border:1px solid #eef2f6; padding:12px; border-radius:8px; }
+    .value h4{ margin:0 0 6px 0; font-size:1rem; }
+    footer.site-footer{ text-align:center; color:#6c757d; padding:12px 8px; margin-top:20px; border-top:1px solid rgba(0,0,0,0.04); }
+    @media(max-width:576px){ .values{ flex-direction:column; } }
+
+
+/* footer negro */
+.site-footer{
+  background:#000;
+  color:#fff;
+  padding:14px 12px;
+  text-align:center;
+}
+.site-footer a{
+  color:#fff;
+  text-decoration:none;
+  opacity:.9;
+}
+.site-footer a:hover{
+  opacity:1;
+  text-decoration:underline;
+}
+
+/* ajustes responsivos */
+@media(min-width:992px){
+  .card-img-top{ height:200px; }
+}
+@media(max-width:576px){
+  .products-wrap{ padding-left:12px; padding-right:12px; }
+}
+
+
